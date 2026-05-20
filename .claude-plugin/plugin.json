@@ -1,0 +1,19 @@
+{
+  "name": "talk-cmo-suite",
+  "description": "Three-skill plugin for preparing a CMO/marketing conversation. /talk-cmo orchestrates. /talk-cmo-prep aggressively scans the cwd git repo to pre-fill the 10-item CMO checklist and renders an interactive HTML with a copy-to-clipboard button. /talk-cmo-handout decodes the copied base64 payload, runs 4-point double verification, then publishes a CMO-clean editorial HTML one-pager to GitHub gist. Only /talk-cmo is user-facing.",
+  "version": "0.1.0",
+  "author": {
+    "name": "m1"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "cmo",
+    "marketing-prep",
+    "editorial-html",
+    "gist-publish",
+    "frontend-design",
+    "repo-scan",
+    "double-verification"
+  ]
+}
