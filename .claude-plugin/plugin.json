@@ -1,9 +1,10 @@
 {
   "name": "talk-cmo-suite",
-  "description": "Three-skill plugin for preparing a CMO/marketing conversation. /talk-cmo orchestrates. /talk-cmo-prep aggressively scans the cwd git repo to pre-fill the 10-item CMO checklist and renders an interactive HTML with a copy-to-clipboard button. /talk-cmo-handout decodes the copied base64 payload, runs 4-point double verification, then publishes a CMO-clean editorial HTML one-pager to GitHub gist. Only /talk-cmo is user-facing.",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "description": "End-to-end CMO conversation toolkit: 3 talk-cmo skills (orchestrator + repo-scan prep + 4-point-verified handout) bundled with the 9 marketing skills from anthropics/knowledge-work-plugins (brand-review, campaign-plan, competitive-brief, content-creation, draft-content, email-sequence, performance-report, seo-audit, start). /talk-cmo orchestrates the editorial HTML one-pager workflow; /talk-cmo-prep aggressively scans the cwd git repo to pre-fill the 10-item checklist and renders an interactive HTML with a copy-to-clipboard button; /talk-cmo-handout double-verifies user-confirmed answers and publishes a CMO-clean editorial HTML one-pager to GitHub gist. The bundled marketing skills give the user / CMO downstream tools (competitive research, campaign planning, content drafting, SEO audit, performance reporting) that share the same MCP server set (Slack, Canva, Figma, HubSpot, Amplitude, Notion, Ahrefs, Similarweb, Klaviyo, Supermetrics).",
   "author": {
-    "name": "m1"
+    "name": "m1",
+    "note": "Marketing skills + .mcp.json + CONNECTORS.md vendored from github.com/anthropics/knowledge-work-plugins/tree/main/marketing (license: see MARKETING-LICENSE)."
   },
   "license": "MIT",
   "skills": "./skills/",
@@ -14,6 +15,14 @@
     "gist-publish",
     "frontend-design",
     "repo-scan",
-    "double-verification"
+    "double-verification",
+    "competitive-brief",
+    "campaign-plan",
+    "content-creation",
+    "seo-audit",
+    "performance-report",
+    "email-sequence",
+    "brand-review",
+    "knowledge-work"
   ]
 }
